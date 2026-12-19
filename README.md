@@ -108,4 +108,6 @@ The prompts marked "verbatim" in [`references/prompts.md`](.claude/skills/alien-
 
 ## License
 
-The material adapted from the source repository, including the verbatim prompts, is used under the MIT licence of Alejandro Hernández Artiles; see [`NOTICE.md`](.claude/skills/alien-idea-search/NOTICE.md). No licence has been chosen yet for this repository's own files.
+This repository's own files are released under the MIT licence; see [`LICENSE`](LICENSE).
+
+The material adapted from the source repository, including the prompts marked "verbatim", stays under the MIT licence of Alejandro Hernández Artiles; see [`NOTICE.md`](.claude/skills/alien-idea-search/NOTICE.md).
