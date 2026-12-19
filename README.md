@@ -1,8 +1,8 @@
-# trialila
+# Alien Idea Search
 
-Claude Code skills for finding ideas that are easy to miss.
+A Claude Code skill that finds overlooked but workable ideas, research directions and product concepts in any field.
 
-trialila currently holds one skill, **alien-idea-search**. It helps Claude find overlooked but workable ideas, research directions and product concepts in any field. It is based on the paper "The Alien Space of Science" (arXiv:2603.01092) and its MIT-licensed code.
+Alien Idea Search (`alien-idea-search`) is based on the paper "The Alien Space of Science" (arXiv:2603.01092) and its MIT-licensed code.
 
 ## Contents
 
@@ -18,7 +18,7 @@ trialila currently holds one skill, **alien-idea-search**. It helps Claude find 
 
 When people or language models are asked for "novel ideas", they tend to land on popular, obvious combinations. The paper's approach is different: the best overlooked ideas are combinations of known pieces that fit together, but that no single community is set up to combine.
 
-alien-idea-search follows that approach:
+Alien Idea Search follows that approach:
 
 1. Claude collects 20 to 60 sources (papers, patents, products, write-ups) from your field and a few neighbouring fields, and tags each with the community that produced it.
 2. It breaks the sources into small, self-contained "idea atoms".
@@ -40,7 +40,7 @@ The optional paper-models route also needs `numpy`, `torch` and `huggingface_hub
 
 ## Installation
 
-**For this repository:** clone it and open Claude Code in the folder. Claude Code loads project skills from `.claude/skills/` automatically.
+**For this repository:** clone it and open Claude Code in the folder. The repository is named `trialila`. Claude Code loads project skills from `.claude/skills/` automatically.
 
 ```bash
 git clone https://github.com/norchcode/trialila.git
